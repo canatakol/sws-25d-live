@@ -253,6 +253,121 @@
         "holdSec": 0.24,
         "releaseSec": 0.45
       }
+    },
+    "light_shield": {
+      "files": [
+        "light_shield_01.mp3"
+      ],
+      "gain": 0.88,
+      "pitchJitter": 0.025,
+      "panSpread": 0.06,
+      "roomSend": 0.14
+    },
+    "omega_charge": {
+      "files": [
+        "omega_charge_01.mp3"
+      ],
+      "gain": 0.9,
+      "pitchJitter": 0.02,
+      "panSpread": 0.04,
+      "roomSend": 0.16
+    },
+    "omega_release": {
+      "files": [
+        "omega_release_01.mp3"
+      ],
+      "gain": 0.98,
+      "pitchJitter": 0.02,
+      "panSpread": 0.08,
+      "roomSend": 0.2,
+      "duck": {
+        "factor": 0.68,
+        "holdSec": 0.14,
+        "releaseSec": 0.32
+      }
+    },
+    "cover_shatter": {
+      "files": [
+        "cover_shatter_01.mp3"
+      ],
+      "gain": 0.9,
+      "pitchJitter": 0.04,
+      "panSpread": 0.16,
+      "roomSend": 0.14
+    },
+    "trap_blast": {
+      "files": [
+        "trap_blast_01.mp3"
+      ],
+      "gain": 0.94,
+      "pitchJitter": 0.03,
+      "panSpread": 0.14,
+      "roomSend": 0.16,
+      "duck": {
+        "factor": 0.76,
+        "holdSec": 0.1,
+        "releaseSec": 0.26
+      }
+    },
+    "terrain_kill": {
+      "files": [
+        "terrain_kill_01.mp3"
+      ],
+      "gain": 0.96,
+      "pitchJitter": 0.03,
+      "panSpread": 0.14,
+      "roomSend": 0.18,
+      "duck": {
+        "factor": 0.74,
+        "holdSec": 0.12,
+        "releaseSec": 0.28
+      }
+    },
+    "pickup_bacta": {
+      "files": [
+        "pickup_bacta_01.mp3"
+      ],
+      "gain": 0.88,
+      "pitchJitter": 0.03,
+      "panSpread": 0.08,
+      "roomSend": 0.12
+    },
+    "holocron_pickup": {
+      "files": [
+        "holocron_pickup_01.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.02,
+      "panSpread": 0.06,
+      "roomSend": 0.18
+    },
+    "victory": {
+      "files": [
+        "victory_01.mp3"
+      ],
+      "gain": 0.96,
+      "pitchJitter": 0,
+      "panSpread": 0.04,
+      "roomSend": 0.22,
+      "duck": {
+        "factor": 0.65,
+        "holdSec": 0.25,
+        "releaseSec": 0.45
+      }
+    },
+    "defeat": {
+      "files": [
+        "defeat_01.mp3"
+      ],
+      "gain": 0.94,
+      "pitchJitter": 0,
+      "panSpread": 0.04,
+      "roomSend": 0.22,
+      "duck": {
+        "factor": 0.65,
+        "holdSec": 0.25,
+        "releaseSec": 0.45
+      }
     }
   }
 }
