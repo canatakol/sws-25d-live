@@ -1,0 +1,43 @@
+{
+  "tracks": {
+    "title": "title_intro_loop_108bpm.mp3",
+    "explore": "tatooine_trench_line.mp3",
+    "combat": "tatooine_trench_line.mp3",
+    "interior": "tatooine_trench_line.mp3",
+    "boss": "tatooine_titans_last_stand_boss.mp3",
+    "hq_boss": "hq_steel_teeth_boss.mp3"
+  },
+  "planetTracks": {
+    "tatooine": {
+      "explore": "tatooine_trench_line.mp3",
+      "combat": "tatooine_trench_line.mp3",
+      "interior": "tatooine_trench_line.mp3",
+      "boss": "tatooine_titans_last_stand_boss.mp3",
+      "hq_boss": "hq_steel_teeth_boss.mp3"
+    },
+    "scarif": {
+      "explore": "tatooine_trench_line.mp3",
+      "combat": "tatooine_trench_line.mp3",
+      "interior": "tatooine_trench_line.mp3",
+      "boss": "tatooine_titans_last_stand_boss.mp3",
+      "hq_boss": "hq_steel_teeth_boss.mp3"
+    },
+    "star_destroyer": {
+      "explore": "tatooine_trench_line.mp3",
+      "combat": "tatooine_trench_line.mp3",
+      "interior": "tatooine_trench_line.mp3",
+      "boss": "tatooine_titans_last_stand_boss.mp3",
+      "hq_boss": "hq_steel_teeth_boss.mp3"
+    }
+  },
+  "modeTracks": {
+    "open_arena": {
+      "explore": "tatooine_trench_line.mp3",
+      "combat": "tatooine_trench_line.mp3",
+      "interior": "tatooine_trench_line.mp3",
+      "boss": "tatooine_titans_last_stand_boss.mp3",
+      "hq_boss": "hq_steel_teeth_boss.mp3"
+    }
+  },
+  "readme": "Drop MP3, OGG, or WAV files into this folder and map keys (title, explore, combat, interior, boss, hq_boss) in tracks, planetTracks[biomeId], or modeTracks[mapMode]."
+}

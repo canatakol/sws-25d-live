@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "librarySource": "/Users/oatakol/Projects/SFX_Library_CC0",
+  "license": "CC0-1.0 + founder pilot slices (commercial-safe, zero attribution required)",
+  "events": {
+    "saber_swing": {
+      "files": [
+        "saber_swing_01.mp3",
+        "saber_swing_02.mp3",
+        "saber_swing_03.mp3",
+        "saber_swing_04.mp3",
+        "saber_swing_05.mp3",
+        "saber_swing_06.mp3"
+      ],
+      "ordered": true,
+      "gain": 0.9,
+      "pitchJitter": 0.04,
+      "panSpread": 0.14,
+      "roomSend": 0.12
+    },
+    "saber_heavy": {
+      "files": [
+        "saber_heavy_01.mp3",
+        "saber_heavy_02.mp3"
+      ],
+      "gain": 0.96,
+      "pitchJitter": 0.035,
+      "panSpread": 0.1,
+      "roomSend": 0.14,
+      "duck": {
+        "factor": 0.82,
+        "holdSec": 0.08,
+        "releaseSec": 0.24
+      }
+    },
+    "saber_hit": {
+      "files": [
+        "saber_hit_01.mp3",
+        "saber_hit_02.mp3",
+        "saber_hit_03.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.045,
+      "panSpread": 0.16,
+      "roomSend": 0.12
+    },
+    "saber_throw": {
+      "files": [
+        "saber_throw_01.mp3",
+        "saber_throw_02.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.03,
+      "panSpread": 0.18,
+      "roomSend": 0.14
+    },
+    "saber_catch": {
+      "files": [
+        "saber_catch_01.mp3",
+        "saber_catch_02.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.03,
+      "panSpread": 0.1,
+      "roomSend": 0.12
+    },
+    "ahsoka_dual_slash": {
+      "files": [
+        "ahsoka_dual_slash_01.mp3",
+        "ahsoka_dual_slash_02.mp3",
+        "ahsoka_dual_slash_03.mp3",
+        "ahsoka_dual_slash_04.mp3"
+      ],
+      "ordered": true,
+      "gain": 0.9,
+      "pitchJitter": 0.04,
+      "panSpread": 0.12,
+      "roomSend": 0.12
+    },
+    "blaster_fire": {
+      "files": [
+        "blaster_fire_light_01.mp3",
+        "blaster_fire_light_02.mp3",
+        "blaster_fire_light_03.mp3"
+      ],
+      "gain": 0.78,
+      "pitchJitter": 0.04,
+      "panSpread": 0.22,
+      "roomSend": 0.1
+    },
+    "blaster_fire_medium": {
+      "files": [
+        "blaster_fire_medium_01.mp3",
+        "blaster_fire_medium_02.mp3",
+        "blaster_fire_medium_03.mp3"
+      ],
+      "gain": 0.84,
+      "pitchJitter": 0.04,
+      "panSpread": 0.2,
+      "roomSend": 0.12
+    },
+    "blaster_fire_heavy": {
+      "files": [
+        "blaster_fire_heavy_01.mp3",
+        "blaster_fire_heavy_02.mp3",
+        "blaster_fire_heavy_03.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.035,
+      "panSpread": 0.16,
+      "roomSend": 0.14
+    },
+    "blaster_deflect": {
+      "files": [
+        "blaster_deflect_01.mp3",
+        "blaster_deflect_02.mp3",
+        "blaster_deflect_03.mp3"
+      ],
+      "gain": 0.94,
+      "pitchJitter": 0.045,
+      "panSpread": 0.24,
+      "roomSend": 0.14
+    },
+    "force_push": {
+      "files": [
+        "force_push_01.mp3",
+        "force_push_02.mp3"
+      ],
+      "gain": 0.98,
+      "pitchJitter": 0.03,
+      "panSpread": 0.08,
+      "roomSend": 0.16,
+      "duck": {
+        "factor": 0.72,
+        "holdSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "force_pull": {
+      "files": [
+        "force_pull_01.mp3",
+        "force_pull_02.mp3"
+      ],
+      "gain": 0.94,
+      "pitchJitter": 0.03,
+      "panSpread": 0.1,
+      "roomSend": 0.14,
+      "duck": {
+        "factor": 0.78,
+        "holdSec": 0.1,
+        "releaseSec": 0.26
+      }
+    },
+    "chain_lightning": {
+      "files": [
+        "chain_lightning_01.mp3",
+        "chain_lightning_02.mp3"
+      ],
+      "gain": 0.88,
+      "pitchJitter": 0.045,
+      "panSpread": 0.2,
+      "roomSend": 0.12
+    },
+    "force_cast": {
+      "files": [
+        "force_cast_01.mp3",
+        "force_cast_02.mp3"
+      ],
+      "gain": 0.9,
+      "pitchJitter": 0.03,
+      "panSpread": 0.1,
+      "roomSend": 0.16
+    },
+    "lightning_storm": {
+      "files": [
+        "lightning_storm_01.mp3",
+        "lightning_storm_02.mp3"
+      ],
+      "gain": 0.94,
+      "pitchJitter": 0.04,
+      "panSpread": 0.18,
+      "roomSend": 0.16,
+      "duck": {
+        "factor": 0.76,
+        "holdSec": 0.1,
+        "releaseSec": 0.28
+      }
+    },
+    "dash": {
+      "files": [
+        "dash_01.mp3",
+        "dash_02.mp3"
+      ],
+      "gain": 0.82,
+      "pitchJitter": 0.05,
+      "panSpread": 0.14,
+      "roomSend": 0.08
+    },
+    "armor_break": {
+      "files": [
+        "armor_break_01.mp3",
+        "armor_break_02.mp3"
+      ],
+      "gain": 0.96,
+      "pitchJitter": 0.03,
+      "panSpread": 0.1,
+      "roomSend": 0.16,
+      "duck": {
+        "factor": 0.74,
+        "holdSec": 0.12,
+        "releaseSec": 0.28
+      }
+    },
+    "execution_finisher": {
+      "files": [
+        "execution_finisher_01.mp3",
+        "execution_finisher_02.mp3"
+      ],
+      "gain": 1.0,
+      "pitchJitter": 0.025,
+      "panSpread": 0.06,
+      "roomSend": 0.18,
+      "duck": {
+        "factor": 0.58,
+        "holdSec": 0.18,
+        "releaseSec": 0.38
+      }
+    },
+    "reinforcement_canceled": {
+      "files": [
+        "reinforcement_canceled_01.mp3"
+      ],
+      "gain": 0.92,
+      "pitchJitter": 0.015,
+      "panSpread": 0.04,
+      "roomSend": 0.1,
+      "duck": {
+        "factor": 0.78,
+        "holdSec": 0.1,
+        "releaseSec": 0.26
+      }
+    },
+    "boss_arrive": {
+      "files": [
+        "boss_arrive_01.mp3"
+      ],
+      "gain": 1.0,
+      "pitchJitter": 0.015,
+      "panSpread": 0.0,
+      "roomSend": 0.2,
+      "duck": {
+        "factor": 0.52,
+        "holdSec": 0.24,
+        "releaseSec": 0.45
+      }
+    }
+  }
+}
